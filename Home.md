@@ -1,1 +1,2 @@
 Welcome to the LT-soen341projectF2023 wiki!
+[Team Rules](https://github.com/chrisegener22/LT-soen341projectF2023/wiki/Team-Rules)
