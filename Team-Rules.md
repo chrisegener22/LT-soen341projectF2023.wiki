@@ -1,4 +1,11 @@
-Operating Github rules:
+# Github rules:
 * Never work on the main dev branch, always branch off into your own branch
 * Make sure to do descriptive and understandable commit titles and descriptions
 * Clear and understandable code -> commentate in code for legibility
+
+## Branches
+master: Production-ready branch. Only develop can be merged to master.
+development: Development branch. Can only be merged to using the PR model. Only tasks, user stories, and bug branches can be merged to develop.
+TASK-#: Task branches. If a task requires code development, create a branch for it. Named according to the Task number (from issues).
+US-#: User Story branches. Used to develop the project's new features. Named according to the User Story number (from issues).
+BUG-#:Bug fixing branches. Named according to the bug number (from issues).
