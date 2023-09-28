@@ -5,7 +5,11 @@
 
 ## Branches
 master: Production-ready branch. Only develop can be merged to master.  
-development: Development branch. Can only be merged to using the PR model. Only tasks, user stories, and bug branches can be merged to develop.  
+dev: Development branch. Can only be merged to using the PR model. Only tasks, user stories, and bug branches can be merged to develop.  
 TASK-#: Task branches. If a task requires code development, create a branch for it. Named according to the Task number (from issues).  
 US-#: User Story branches. Used to develop the project's new features. Named according to the User Story number (from issues).  
 BUG-#:Bug fixing branches. Named according to the bug number (from issues).  
+
+Always branch off of the dev branch instead of the master in order to pull all the new features that were merged into development but not master yet.
+
+
