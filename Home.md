@@ -1,5 +1,6 @@
 Welcome to the LT-soen341projectF2023 wiki!
 
-# Links to Important Pages \
+# Links to Important Pages  
+
 [Team Rules](https://github.com/chrisegener22/LT-soen341projectF2023/wiki/Team-Rules) \
 [Installation instructions](https://github.com/chrisegener22/LT-soen341projectF2023/wiki/Installation-Instructions)
