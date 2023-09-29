@@ -12,7 +12,7 @@
 
 Always branch off of the dev branch instead of the master in order to pull all the new features that were merged into development but not master yet.
 
-When you think your feature is fully ready, it is time to do a pull request to the ```dev``` branch from your feature branch.
+When you think your feature is fully ready, it is time to do a pull request to the ```dev``` branch from your feature branch.  
 ->Ensure you resolve all merge conflicts  
 ->Ask for a code review by 2 other team members  
 ->Ensure your commits are descriptive  
