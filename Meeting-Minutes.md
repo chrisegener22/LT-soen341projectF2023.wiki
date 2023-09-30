@@ -1,0 +1,65 @@
+# Meeting 1 - 21/9/2023
+Time: 4:30 pm - 5:30 pm
+
+Participants:
+- Chris
+- Azal
+- Yash
+
+Work Done:
+- Made GitHub repo
+- Started readme
+- Started wiki page
+
+Next Steps:
+- Decide which framework to use
+- Decide tech stack(React.js) and vercel hosting
+- Decide roles 
+- Write User Stories
+- Finish Wiki
+- Task Breakdown and Assigning tasks
+
+Next meeting: 26/9/2023
+
+# Meeting 2 - 26/9/2023
+Time: 8:00 pm - 9:30 pm
+
+Participants:
+- Azal
+- Yash
+- Siming
+- Chris
+
+Work Done:
+- Finished writing user stories
+- Started Issues for them
+
+Decisions Made:
+- Decided to use MongoDB, Express, React.js, Node.js
+    - Chris has experience with this tech stack
+
+Next Steps:
+- Write Acceptance Criterions
+- Breakdown Task
+- Plan for sprint 2
+
+Next meeting: 28/9/2023
+
+# Meeting 3 - 28/9/2023 
+Time: 4:15 pm - 6:00 pm
+
+Participants:
+- Azal
+- Yash
+- Siming
+- Chris
+
+Work Done:
+- Set up development environment
+- Began writing tasks
+
+Next Steps:
+- Assign priorities to tasks
+- Assign tasks to team members
+
+Next Meeting: -
