@@ -62,4 +62,4 @@ Next Steps:
 - Assign priorities to tasks
 - Assign tasks to team members
 
-Next Meeting: -
+Next Meeting: 1/10/2023
