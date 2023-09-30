@@ -10,7 +10,7 @@ Does not include work done during meetings (This can be seen in Meeting Minutes)
 
 # Yash
 19/09-29/09 - Wrote meeting minutes - 2h\
-28/09 - Broke down user stories into tasks - 2h\
+28/09 - Broke down user stories into tasks - 1h\
 29/09 - Wrote the meeting minutes from the code folders to the wiki - 0.1h\
 29/09 - Planned for sprint 2 in the burndown chart -  2h
 
