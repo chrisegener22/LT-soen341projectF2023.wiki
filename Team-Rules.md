@@ -19,4 +19,5 @@ When you think your feature is fully ready, it is time to do a pull request to t
 
 ## Issues
 Follow the issue naming convention, namely TYPE-# (where first digit is the sprint number and second is the issue number) Ex. US-3.4
+Add the correct labels for the issue (For type, front-end/back end tasks, and priority)
 
