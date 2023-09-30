@@ -1,4 +1,4 @@
-# Welcome to the LT-soen341projectF2023 wiki!
+Welcome to the LT-soen341projectF2023 wiki!
 Please look at the side bar for our pages!  
 
 # Links to Important Pages  
