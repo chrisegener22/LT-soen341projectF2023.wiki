@@ -1,4 +1,4 @@
-Welcome to the LT-soen341projectF2023 wiki!
+# Welcome to the LT-soen341projectF2023 wiki!
 Please look at the side bar for our pages!  
 
 # Links to Important Pages  
@@ -6,5 +6,5 @@ Please look at the side bar for our pages!
 [Team Rules](https://github.com/chrisegener22/LT-soen341projectF2023/wiki/Team-Rules)   
 [Installation instructions](https://github.com/chrisegener22/LT-soen341projectF2023/wiki/Installation-Instructions)  
 [Meeting Minutes](https://github.com/chrisegener22/LT-soen341projectF2023/wiki/Meeting-Minutes)
-[Sprint 1 Contributions Logs](https://github.com/chrisegener22/LT-soen341projectF2023/wiki/Sprint-1-Contribution-Logs)  
+[Sprint 1 Contribution Logs](https://github.com/chrisegener22/LT-soen341projectF2023/wiki/Sprint-1-Contribution-Logs)
 [Sprint Planning](https://docs.google.com/spreadsheets/d/1qEVQkCedQvJylNNBHrwI46HAtd78dwZbcgy_KszbAKw/edit?usp=sharing)
