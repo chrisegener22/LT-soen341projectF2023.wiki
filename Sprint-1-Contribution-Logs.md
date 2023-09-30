@@ -5,7 +5,7 @@ Does not include work done during meetings (This can be seen in Meeting Minutes)
 # Azal
 19/09-29/09 - Wrote all Wiki Pages (except meeting minutes) - 2h  
 19/09 - Added initial Project description and goal to README -0.5h
-26/09 - Wrote Technologies section in Read me - 1h  
+26/09 - Wrote Technologies section in Read me - 1h  \
 
 
 # Yash
