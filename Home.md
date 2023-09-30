@@ -1,5 +1,7 @@
 Welcome to the LT-soen341projectF2023 wiki!
 Please look at the side bar for our pages!  
+
+[Sprint 2 Plan] (https://docs.google.com/spreadsheets/d/1qEVQkCedQvJylNNBHrwI46HAtd78dwZbcgy_KszbAKw/edit#gid=0_)
 # Links to Important Pages  
 
 [Team Rules](https://github.com/chrisegener22/LT-soen341projectF2023/wiki/Team-Rules) \
