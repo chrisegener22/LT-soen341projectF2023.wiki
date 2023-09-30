@@ -1,9 +1,9 @@
-- [ ] Finish Task breakdown
+- [x] Finish Task breakdown
 - [ ] Assign tasks
 - [ ] Add correct role for everyone
 - [ ] Improve Instruction wiki
 - [ ] Team rules
 - [ ] How to manage repo
 - [ ] 3 backend framework analysis
-- [ ] Appendix from google docs (next sprint plan)
-- [ ] put meeting minutes in wiki
+- [x] Appendix from google docs (next sprint plan)
+- [x] put meeting minutes in wiki
