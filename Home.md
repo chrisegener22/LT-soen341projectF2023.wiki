@@ -1,5 +1,5 @@
 Welcome to the LT-soen341projectF2023 wiki!
-
+Please look at the side bar for our pages!  
 # Links to Important Pages  
 
 [Team Rules](https://github.com/chrisegener22/LT-soen341projectF2023/wiki/Team-Rules) \
