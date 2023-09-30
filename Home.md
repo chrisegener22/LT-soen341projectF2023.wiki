@@ -1,10 +1,10 @@
 Welcome to the LT-soen341projectF2023 wiki!
 Please look at the side bar for our pages!  
 
-[Sprint 2 Plan](https://docs.google.com/spreadsheets/d/1qEVQkCedQvJylNNBHrwI46HAtd78dwZbcgy_KszbAKw/edit#gid=0_)
 # Links to Important Pages  
 
-[Team Rules](https://github.com/chrisegener22/LT-soen341projectF2023/wiki/Team-Rules) \
-[Installation instructions](https://github.com/chrisegener22/LT-soen341projectF2023/wiki/Installation-Instructions) \
-[Meeting Minutes](https://github.com/chrisegener22/LT-soen341projectF2023/wiki/Meeting-Minutes) \
+[Team Rules](https://github.com/chrisegener22/LT-soen341projectF2023/wiki/Team-Rules)   
+[Installation instructions](https://github.com/chrisegener22/LT-soen341projectF2023/wiki/Installation-Instructions)  
+[Meeting Minutes](https://github.com/chrisegener22/LT-soen341projectF2023/wiki/Meeting-Minutes)  
+  
 [Sprint Planning](https://docs.google.com/spreadsheets/d/1qEVQkCedQvJylNNBHrwI46HAtd78dwZbcgy_KszbAKw/edit?usp=sharing)
