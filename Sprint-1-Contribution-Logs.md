@@ -27,3 +27,4 @@ Does not include work done during meetings (This can be seen in Meeting Minutes)
 
 
 # Quang
+29/9 - Broke down user stories into tasks - 1h
