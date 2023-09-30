@@ -18,6 +18,11 @@ Does not include work done during meetings (This can be seen in Meeting Minutes)
 
 
 # Siming
+26/09 - Created user stories and editing - 2h
+28/09 - Broke down user stories into tasks - 0.5h
+29/09 - Edit the Burndown Chart - 1h
+
+
 
 
 
