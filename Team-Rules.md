@@ -17,4 +17,6 @@ When you think your feature is fully ready, it is time to do a pull request to t
 ->Ask for a code review by 2 other team members  
 ->Ensure your commits are descriptive  
 
+## Issues
+Follow the issue naming convention, namely TYPE-# (where first digit is the sprint number and second is the issue number) Ex. US-3.4
 
