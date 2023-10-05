@@ -55,7 +55,7 @@ Participants:
 - Chris
 
 Work Done:
-- Set up development environment
+- Set up the development environment
 - Began writing tasks
 
 Next Steps:
@@ -63,3 +63,25 @@ Next Steps:
 - Assign tasks to team members
 
 Next Meeting: 1/10/2023
+
+# Meeting 4 - 5/10/2023
+Time: 4:15-5
+
+Participants:
+-Quang
+-Siming
+-Chris 
+-Yash
+
+Work Done:
+- Decided on backend framework (Express)
+- Continuous Integration series
+- Feedback on Sprint 1 and room for improvement by the TA
+
+
+Next Steps:
+- Work on the homepage
+- Start on the developing phase
+- Understanding Sprint 2
+
+Next Meeting: 
