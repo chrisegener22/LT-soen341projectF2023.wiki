@@ -65,7 +65,7 @@ Next Steps:
 Next Meeting: 1/10/2023
 
 # Meeting 4 - 5/10/2023
-Time: 4:15-5
+Time: 4:15-5:15
 
 Participants:
 -Quang
