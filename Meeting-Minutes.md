@@ -68,10 +68,10 @@ Next Meeting: 1/10/2023
 Time: 4:15-5:15
 
 Participants:
--Quang
--Siming
--Chris 
--Yash
+- Quang
+- Siming
+- Chris 
+- Yash
 
 Work Done:
 - Decided on backend framework (Express)
