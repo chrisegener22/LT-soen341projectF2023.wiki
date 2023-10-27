@@ -84,4 +84,23 @@ Next Steps:
 - Start on the developing phase
 - Understanding Sprint 2
 
-Next Meeting: 
+Next Meeting: 26/10/2023
+
+# Meeting 5 - 26/10/2023
+Time: 4:15-5:15
+
+Participants:
+- Quang
+- Siming
+- Chris 
+- Yash
+
+Work Done:
+- Finished the demo with the TA
+- Finishing tasks for Sprint 2 Submission
+
+
+Next Steps:
+- Work on tasks for spring 3
+- Continue on the developing phase
+- Understanding Sprint 3
