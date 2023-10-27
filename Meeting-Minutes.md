@@ -101,6 +101,6 @@ Work Done:
 
 
 Next Steps:
-- Work on tasks for spring 3
+- Work on tasks for Sprint 3
 - Continue on the developing phase
 - Understanding Sprint 3
