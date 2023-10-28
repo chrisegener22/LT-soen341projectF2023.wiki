@@ -19,6 +19,7 @@ Does not include work done during meetings (This can be seen in Meeting Minutes)
 # Siming
 - 24/10 -Completed "Task: sign-in options" - 3h
 - 27/10 - Completed "Sprint 3 planning" - 2h
+- 27/10 - Update Github with new issues and stories - 1h
 
 
 # Quang
