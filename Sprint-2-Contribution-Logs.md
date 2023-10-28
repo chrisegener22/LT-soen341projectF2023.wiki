@@ -23,4 +23,4 @@ Does not include work done during meetings (This can be seen in Meeting Minutes)
 
 # Quang
 - 25/10 - Completed "Task: register page" - 4h
-- 27/10 - Updating meeting minutes and Sprint 3 Planning - 0.5h
+- 27/10 - Updating documentation - 1h
