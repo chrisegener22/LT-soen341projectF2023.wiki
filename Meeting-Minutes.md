@@ -105,7 +105,7 @@ Next Steps:
 - Continue on the developing phase
 - Understanding Sprint 3
 
-# Meeting 6 - 3/11/2023
+# Meeting 6 - 2/11/2023
 Time: 4:15-5:15
 
 Participants:
