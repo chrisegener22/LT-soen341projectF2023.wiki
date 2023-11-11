@@ -104,3 +104,36 @@ Next Steps:
 - Work on tasks for Sprint 3
 - Continue on the developing phase
 - Understanding Sprint 3
+
+# Meeting 6 - 3/11/2023
+Time: 4:15-5:15
+
+Participants:
+- Siming
+- Yash
+
+Work Done: 
+- Complete discussion on Sprint tasks, vision/ideas
+- Separation of tasks
+
+Next steps:
+- Work on Tasks for Sprint 3
+- Preparation for demo next week
+
+# Meeting 7 - 9/11/2023
+Time: 4:15-5:15
+
+Participants:
+- Siming
+- Chris
+- Yash
+
+Work Done: 
+- Demonstration for Sprint 3
+- Discussion with TA
+
+Next steps:
+- Discussion on Tasks for Sprint 4
+- Separation of Tasks for Sprint 4
+- Work on Tasks for Sprint 4
+
