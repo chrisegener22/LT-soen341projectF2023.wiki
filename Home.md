@@ -8,5 +8,5 @@ Please look at the side bar for our pages!
 [Meeting Minutes](https://github.com/chrisegener22/LT-soen341projectF2023/wiki/Meeting-Minutes)\
 [Sprint 1 Contribution Logs](https://github.com/chrisegener22/LT-soen341projectF2023/wiki/Sprint-1-Contribution-Logs)\
 [Sprint 2 Contribution Logs](https://github.com/chrisegener22/LT-soen341projectF2023/wiki/Sprint-2-Contribution-Logs)\
-[Sprint 3 Contribution Logs](https://github.com/chrisegener22/LT-soen341projectF2023/wiki/Sprint-2-Contribution-Logs)\
+[Sprint 3 Contribution Logs](https://github.com/chrisegener22/LT-soen341projectF2023/wiki/Sprint-3-Contribution-Logs)\
 [Sprint Planning](https://docs.google.com/spreadsheets/d/1qEVQkCedQvJylNNBHrwI46HAtd78dwZbcgy_KszbAKw/edit?usp=sharing)
