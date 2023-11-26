@@ -163,10 +163,10 @@ Next steps:
 Time: 20:00-21:00
 
 Participants:
--Siming 
--Chris
--Yash
--Quang
+- Siming 
+- Chris
+- Yash
+- Quang
 
 Work Done:
 - Summary of what each team member has worked on and finished
