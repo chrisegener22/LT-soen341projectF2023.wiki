@@ -159,7 +159,7 @@ Next steps:
 - Work on visit dates tasks
 - Research on map feature
 
-#9 Meeting 9 - 25/11/2023
+# Meeting 9 - 25/11/2023
 Time: 20:00-21:00
 
 Participants:
