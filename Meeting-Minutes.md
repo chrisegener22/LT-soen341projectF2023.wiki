@@ -137,3 +137,48 @@ Next steps:
 - Separation of Tasks for Sprint 4
 - Work on Tasks for Sprint 4
 
+# Meeting 8 - 16/11/2023
+Time: 4:15-5:15
+
+Participants:
+- Siming
+- Chris
+- Yash
+
+Work Done: 
+- Discussion about custom feature: add a map to display address
+- Clarification with the TA about the details of major features for Sprint 4
+- Explored ideas of potential maps that we could implement 
+- Discussed the formula for the mortgage calculator
+- Discussed the UI for the calculator, drawings and doodles
+- Made a list of unfinished/unrefined features from previous Sprints
+
+Next steps:
+- Work on map
+- Work on mortgage calculator
+- Work on visit dates tasks
+- Research on map feature
+
+#9 Meeting 9 - 25/11/2023
+Time: 20:00-21:00
+
+Participants:
+-Siming 
+-Chris
+-Yash
+-Quang
+
+Work Done:
+- Summary of what each team member has worked on and finished
+- Demonstration of some encountered problems and solutions
+- Administrative work
+
+Next Steps:
+- Preparation for due date
+- More administrative work 
+- Final report
+- Power Point presentation
+
+
+
+
